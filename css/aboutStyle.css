@@ -1,0 +1,557 @@
+@import './style.css' ;
+
+.About__Header__SubContainer {
+    width: 100%;
+    padding: 100px 0;
+    background-image: url('./images/image03.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+
+}
+
+.About__Header__SubContainer h1 {
+    
+    font-size: 56px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+
+
+.About__SecretPart {
+    padding:80px 0 ;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.About__SecretPart h1{ 
+     color:rgb(37, 48, 72) ;
+     font-weight: 400;
+     margin-bottom: 30px;
+
+}
+.About__SecretPart h2{ 
+     color:rgb(37, 48, 72) ;
+     font-weight: 500;
+     font-size: 19px;
+     
+}
+.About__SecretPart p{ 
+    font-size: 19px;
+    line-height: 36px;    
+    color: rgb(96, 96, 96);
+}
+.About__SecretPart__Content {
+   
+    max-width: 576px;
+    margin: auto;
+}
+
+
+
+.About__SecretPart__Image {
+    width: 100%;
+    max-width: 576px;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.About__SecretPart__Content__Features {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr; 
+    padding: 10px 10px;
+    gap: 50px;
+}
+
+.About__SecretPart__Content__Features .feature {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid var(--primary) ;
+}
+.feature h2{ 
+    font-family:var(--fontD);
+    color: var(--primary);
+}
+
+
+
+
+.About__NumbersSlider{
+    margin-top: 20px;
+    background-color: rgb(248, 248, 248);;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    font-size: 34px;
+}
+
+.About__NumbersSlider__Item  {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 150px;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    color: rgb(193, 171, 132); 
+}
+
+.About__NumbersSlider__Item i {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.CounterValue {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.CounterLable {
+    color: rgba(0, 0, 0, 0.55);
+    font-size: 20px;
+    font-family: "Alegreya Sans";
+}
+
+ 
+.about_pg4 .Image{
+    width: 100% ;
+    text-align: center;
+}
+.about_pg4 img{ 
+    width: 100%;
+     max-width: 600px;
+     margin: auto;
+     border-radius: 10px;
+}
+
+   .about_pg4{ 
+    
+    color: black;
+    padding: 30px;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+} 
+.paragraphs{ 
+   
+   margin-top: 50px;
+ } 
+ .Image{ 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ .one{ 
+    font-family: "Alegreya";
+    font-weight: 400;
+    color:rgb(37, 48, 72);
+    font-size: 36px;
+    line-height: 38px;
+ }
+ .two{ 
+    font-size: 28px;
+    font-weight: 400;
+    font-family: "Dancing Script";
+    color:rgb(193, 171, 132) ;
+    height: 38px;
+    line-height: 50px;
+    margin-bottom:15px ;
+ }
+ .three{ 
+    color:rgb(104, 104, 104);
+    font-family: "Alegreya Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+
+
+ }
+ .about_pg4 ul{ 
+    margin-top: 30px;
+    height: 280px;
+ }
+ .about_pg4 i{ 
+    background-color:rgb(193, 171, 132);
+    border-radius: 50%;
+    color: white;
+    line-height: 52px;
+    width: 50px;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    text-align: center;
+    font-size: 24px;
+
+    
+ }
+ .about_pg4 span{ 
+     font-family: "Alegreya Sans";
+     font-size: 18px;
+     font-weight: 400;
+     color: rgb(104, 104, 104);
+ }
+
+
+.about_pg5 {
+    max-width: 100%;
+    background: rgb(248, 248, 248);
+        padding: 40px;
+
+}
+
+.about_pg5 .header {
+    text-align: center;
+    margin-bottom: 50px;
+    
+}
+
+ .title {
+    font-size: 30px;
+    color: rgb(37, 48, 72);
+    font-weight: 400px;
+    margin-bottom: 10px;
+
+}
+
+.subtitle {
+    font-size: 17px;
+    color: rgb(136, 136, 136);
+    margin-bottom: 0;
+}
+
+ .about_pg5 .items {
+    display: grid;
+     grid-template-columns: 1fr; 
+     gap: 50px;
+}
+
+.items .item {
+    min-width: 280px;
+    border-radius: 12px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.item h2 {
+    font-family: "Alegreya";
+    font-size: 21px;
+    color: rgb(37, 48, 72);
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.item p {
+    font-family: 'Alegreya Sans';
+    font-size: 18px;
+    color: rgb(104, 104, 104);
+    margin-bottom: 15px;
+    line-height: 33px;
+}
+
+
+
+.about_pg6 {
+    padding:50px 0 ;
+    text-align: center;
+}
+
+.about_pg6 .header h1 {
+    font-family: "Alegreya";
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: rgb(37, 48, 72);
+}
+
+.about_pg6 .subtitle {
+    font-family: "Alegreya Sans";
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.profiles {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.profile {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition:  0.3s ;
+    text-align: center;
+}
+
+.profile:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.profile-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.name {
+    font-size: 21px;
+    color: rgb(37, 48, 72);
+    font-family: "Alegreya";
+    margin-bottom: 5px;
+    font-weight: 400;
+}
+
+.job{ 
+    font-size:14px ;
+    color: rgb(153, 153, 153);
+    font-weight: 400;
+    font-family: 'Alegerya Sans';
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.about_social {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    justify-content: center;
+}
+
+.about_social a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-color: #eaeaea;
+    border-radius: 50%;
+    color: #323131;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+.about_social a:hover{ 
+      transition: all 0.3s ease;
+          transform: translateY(-10px);
+
+
+}
+.about_twitter:hover {
+    background-color: #1da1f2;
+    color: #fff;
+}
+
+.about_facebook:hover {
+    background-color: #1877f2;
+    color: #fff;
+}
+
+
+.description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+.about_pg7 {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.background {
+    position: absolute;
+    top: 0;
+    left: -20px;
+    width: 130%;
+    scale: 1.3;
+    height: 460px; 
+    background-image: url('../css/images/image03.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-size: 100%;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.463); /* Dark overlay with 70% opacity */
+    z-index: 1;
+}
+
+.content {
+    position: relative;
+    text-align: center;
+    z-index: 2;
+    max-width: 600px;
+    padding: 20px;
+}
+
+.content h1 {
+    font-size: 32;
+    margin-bottom: 15px;
+    color: rgb(255, 255, 255);
+    font-family: "Alegreya";
+    font-weight: 400;
+
+ }
+
+.content p {
+    font-size: 20px;
+    font-family: "Alegreya Sans";
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.82);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+
+.book-button {
+    display: inline-block;
+    height: 66px;
+    width:120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.82);
+    background: rgb(193, 171, 132);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+        text-decoration: none;
+        margin: auto;
+        letter-spacing: 1px;
+
+}
+
+.book-button:hover {
+    transform: translateY(-2px);
+    background:rgb(51,51,51);
+}
+.FooterPart{ 
+    margin-top: 1;
+}
+
+
+@media (min-width: 771px) {
+    .login{ display: block;}
+    .loginLinkes{
+         display:none;
+    }
+    .About__SecretPart{ 
+        display: flex;
+        align-items: center;
+    }
+   .About__SecretPart__Content__Features {
+            grid-template-columns: repeat(2, 1fr);
+
+    }
+    .image-container{ 
+         width: 50%;
+    }
+    .About__SecretPart__Image{ 
+       height: 30vw;
+      
+
+    }
+    .About__NumbersSlider{ 
+        flex-direction: row;
+        height: 300px ;
+        align-items: center;
+    }
+    .about_pg4 { 
+        display: flex;
+        align-items: center;
+        gap: 10%;
+    }
+    .about_pg4 .Image{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .about_pg4 .paragraphs{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .about_pg4 ul{ 
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+     }
+    
+     .about_pg5 .items{ 
+              grid-template-columns: 1fr 1fr 1fr; 
+
+
+     }
+     .about_pg5 .item{ 
+        width: 100%;
+        min-width: 0;
+     }
+     .about_pg6 .profiles{ 
+        grid-template-columns: 1fr 1fr 1fr;
+     }
+     .profile-image{ 
+         height: 350px;
+         max-width: 350px;
+     }
+         .nav{ justify-content: space-around;}
+     .links{
+         display: block;
+    margin-right: 10px;
+    width: 450px;
+   
+
+    
+  }
+    .list{display: none; }
+   
+.links ul{ 
+    list-style: none;
+    text-decoration: none;
+    display: flex; 
+    flex-direction: row;
+    justify-content: space-around;
+    width:100% ;
+    margin-right: 10%;
+    
+}
+
+.links li a{ 
+    text-decoration: none;
+    font-size: 17px;
+    color: rgb(122, 122, 122);
+}
+}

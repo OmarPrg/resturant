@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Booking</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/bookingStyle.css">
+
+</head>
+<body>
+    
+       <div class="NavBar">
+        <div class="NavBar__Logo">
+          <p><a href="./index.html">  <img src="../css/images/image01.png" alt="Logo"></a></p>
+        </div>
+        
+        <div class="NavBar__List" id="dropList" onclick="listFunction()">
+            <p><i class="fas fa-bars"></i></p>
+        </div>
+        
+        <div class="NavBar__Links"  id="links">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./booking.html" style="color:rgb(193, 171, 132)">Booking</a></li>
+                <li><a href="">Blog</a></li>
+                <li><a href="">Contact</a></li>
+                <li>
+                     <div class="NavBar__Links__LoginLinke"> 
+                          <a href="./signin.html">   
+                          <i class="fa-solid fa-user"></i>
+                          <p>Login/Register</p>  </a>
+                     </div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="NavBar__Login"> 
+              <a href="./signin.html">   
+                    <i class="fa-solid fa-user"></i>
+                    <p>Login/Register</p> 
+               </a>
+        </div>
+    </div>
+
+ <div class="container">
+    <div class="layout"></div>
+    <div class="booking-container">
+        <h1>KAZOKU</h1>
+        <div class="stepsBar">
+            <div class="step "><i class="fas fa-calendar-alt" onclick="nextStep(1)"></i></div>
+            <div class="step"><i class="fas fa-clock"  onclick="nextStep(2)"></i></div>
+            <div class="step"><i class="fas fa-wine-glass" onclick="nextStep(3)"></i></div>
+            <div class="step"><i class="fas fa-user" onclick="nextStep(4)"></i></div>
+            <div class="step"><i class="fas fa-check" onclick="nextStep(5)"></i></div>
+        </div>
+
+        <div id="step1" style="display: block;" class="current-step">
+            <h2 class="stepTitle">Kindly choose your reservation date:</h2>
+            <div class="date-picker">
+                <input type="date" oninput="dateValue(this)" id="reservation-date" >
+            </div>
+            <button class="continue-btn" onclick="nextStep(2)">Continue</button>
+        </div>
+
+        <div id="step2" style="display: none;" >
+            <h2 class="stepTitle">Kindly pick a time slot:</h2>
+            <div class="timeSlots">
+                <div class="timeSlot " id="timeSlot1" onclick="selectTimeSlot(this)">Lunch<br>02:00 PM - 07:00 PM</div>
+                <div class="timeSlot" id="timeSlot2" onclick="selectTimeSlot(this)">Early Dinner<br>07:00 PM - 10:00 PM</div>
+                <div class="timeSlot" id="timeSlot3" onclick="selectTimeSlot(this)">Late Dinner<br>10:00 PM - 01:00 AM</div>
+            </div>
+            <button class="continue-btn" onclick="nextStep(3)">Continue</button>
+        </div>
+
+        <div id="step3" style="display: none;" >
+            <h2 class="stepTitle">Which area do you prefer?</h2>
+            <div class="slideContainer">
+                <div class="areaOptions">
+                  <div class="areaOption  " id="indoor" onclick="selectArea(this)">Indoor</div>
+                  <div class="areaOption " id="outdoor" onclick="selectArea(this)">Outdoor</div>
+               </div>
+                 <h2 class="stepTitle">How many guests are coming?</h2>
+              <div class="guestCounter">
+                <button id="minus" onclick="changeGuestCount(-1)" disabled>-</button>
+                <span id="guestCount">1</span>
+                <button id="plus" onclick="changeGuestCount(1)">+</button>
+              </div>
+            </div>
+            <button class="continue-btn" onclick="nextStep(4)">Continue</button>
+        </div>
+
+        <div id="step4" style="display: none;" >
+           <div class="part1" >
+             <h2 class="stepTitle">Kindly enter the required details below:</h2>
+             <div class="inputs">
+                <div class="inputContainer input1"> 
+                    <input type="text" id="name" required   autocomplete="new">
+                    <div class="lableLine">Name*</div>
+                </div>
+                 <div class="inputContainer input2"> 
+                    <input type="text" id="email" required  autocomplete="new">
+                    <div class="lableLine">Email*</div>
+                </div>
+                  <select class="countryCode" id="selectCode" onchange="updatePlaceholder()">
+                     <option class="option" style="color: white; background-color: #000000d5; font-size: 1rem;" value="+20">+20 (Egy) </option>
+                     <option class="option" style="color: white; background-color: #000000d5; font-size: 1rem;" value="+1">+1 (US)</option>
+                     <option class="option" style="color: white; background-color: #000000d5; font-size: 1rem;" value="+44">+44 (UK)</option>
+                     <option class="option" style="color: white; background-color: #000000d5; font-size: 1rem;" value="+91">+91 (Id)</option>
+                     <option class="option" style="color: white; background-color: #000000d5; font-size: 1rem;" value="+81">+81 (Jp)</option>
+                     <option class="option" style="color: white; background-color: #000000d5; font-size: 1rem;" value="+33">+33 (Fr)</option>
+
+                  </select>
+                
+                 <div class="inputContainer input4"> 
+                    <input type="text" id="phoneNumber" required  autocomplete="new">
+                    <div class="lableLine">Phone number*</div>
+                </div>
+              
+             </div>
+             <button class="continue-btn" onclick="agentDetails() ,nextStep(5) , sendCode() ,ValidPhoneNumber()">Continue</button>
+           </div>                                               
+
+           
+        </div>
+          <div id="step5" style="display: none;">
+            <div class="part2" > 
+            <h2 class="stepTitle">Kindly enter the verification code (OTP)</h2>
+            <p>sent to <span id="vlidPhoneNumber">+201117425125</span> check the "junk folder"</p>
+            <div class="otpInput">
+                <input type="text" maxlength="1" id="feild1" oninput="moveFun(1)" autocomplete="off" />
+                <input type="text" maxlength="1" id="feild2" oninput="moveFun(2)" autocomplete="off" />
+                <input type="text" maxlength="1" id="feild3" oninput="moveFun(3)" autocomplete="off" />
+                <input type="text" maxlength="1" id="feild4" oninput="moveFun(4)" autocomplete="off" />
+            </div>
+            <h4>Didn't recieve a code ? <a onclick="sendCode()" href="">send again.</a></h4>
+            <button class="continue-btn vertify" disabled onclick="nextStep(6) ,confirm()"  >Continue</button>
+            <button class="cancelBtn" onclick="nextStep(4)">Cancel</button>
+        </div>
+          </div>
+
+          <div id="step6" style="display: none;">
+            <h2 class="stepTitle">Kindly confirm your reservation details:</h2>
+          <div class="details">
+              <div class="confirmationDetails">
+                <i class="fas fa-user confirmation-icon"></i>
+                <p class="confirmationValue nameConf">om74755057@gmail.com</p>
+            </div>
+            <div class="confirmationDetails">
+                <i class="fas fa-phone confirmation-icon"></i>              
+                 <p class="confirmationValue phonenumberConf">+201117425125</p>
+                
+            </div>
+            <div class="confirmationDetails">
+                <i class="fas fa-envelope confirmation-icon"></i>
+                <p class="confirmationValue emailConf">om74755057@gmail.com</p>
+                
+            </div>
+            <div class="confirmationDetails">
+                <i class="fas fa-calendar-alt confirmation-icon"></i>
+                <p class="confirmationValue dateConf">12/08/2025</p>
+            </div>
+            <div class="confirmationDetails">
+                <i class="fas fa-clock confirmation-icon"></i>
+                <p class="confirmationValue timeConf">Early Dinner</p>
+            </div>
+            <div class="confirmationDetails" style="border: none;">
+                <i class="fas fa-users confirmation-icon"></i>
+                <p class="confirmationValue personsConf">1 Persons</p>
+            </div>
+          </div>
+            <button class="confirm-btn" onclick="confirmBooking()">Confirm</button>
+        </div>
+    </div>
+
+        
+    </div>
+    
+</body>
+<script src="../js/bookingIndex.js"></script>
+</html>
